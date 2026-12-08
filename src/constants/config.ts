@@ -48,7 +48,7 @@ export const config: TConfig = {
   },
   hero: {
     name: "Dhanoop P",
-    p: ["I develop  user", "interfaces and web applications"],
+    p: [" AI/ML and Full Stack Engineer"],
   },
   contact: {
     p: "Get in touch",
@@ -69,11 +69,11 @@ export const config: TConfig = {
     about: {
       p: "Introduction",
       h2: "Overview.",
-      content: `I'm a Results-driven Full Stack Developer with hands-on experience in developing scalable web applications using MERN Stack technologies
-      including React.js, Node.js, Express.js, and MongoDB. Skilled in frontend and backend development, RESTful API development,
-      authentication and authorization, database management, responsive UI design, and state management. Experienced in integrating
-      payment gateways, cloud services, and modern web technologies to build secure and user-friendly applications. Strong problem-solving
-      abilities with a passion for software engineering, clean code practices, performance optimization, and continuous learning.`,
+      content: `I’m a passionate Full Stack Developer with hands-on experience in building scalable, responsive, and user-friendly web applications using the MERN stack,NextJS including React.js,React Native, Node.js, Express.js, MongoDB,MySQL and PostgreSQL. I specialize in developing end-to-end web solutions, RESTful APIs, secure authentication systems, database management, and third-party integrations.
+
+Alongside full stack development, I have developed practical knowledge of Artificial Intelligence and Machine Learning, including Python, data preprocessing, exploratory data analysis, Pandas, NumPy, Scikit-learn, and machine learning model development and evaluation. I’m interested in exploring how AI/ML capabilities can be integrated into modern software applications to build smarter, more efficient solutions.
+
+With a strong foundation in software engineering, problem-solving, and continuous learning, I enjoy working across both web development and AI-driven technologies to transform ideas into impactful digital products.`,
     },
     experience: {
       p: "What I have done so far",

@@ -34,6 +34,7 @@ import {
   threejs,
   dstore,
 } from "../assets";
+import {aachimma,Silverspoon,matchwell,Hoomenbeen,signe,liora} from "../assets/projectimg";
 
 export const navLinks: TNavLink[] = [
   {
@@ -64,11 +65,11 @@ export const navLinks: TNavLink[] = [
 
 const services: TService[] = [
   {
-    title: "Full stack Web Developer",
+    title: "AI/ML Engineer",
     icon: web,
   },
   {
-    title: "frontend React.js Developer",
+    title: "Full stack Software Developer",
     icon: mobile,
   },
   {
@@ -76,7 +77,7 @@ const services: TService[] = [
     icon: backend,
   },
   {
-    title: "React Native Developer",
+    title: "App Developer",
     icon: creator,
   },
 ];
@@ -138,11 +139,42 @@ const technologies: TTechnology[] = [
 
 const experiences: TExperience[] = [
   {
+    title: "AI/ML Intern",
+    companyName: "Logipromptpro Academy",
+    icon: creator,
+    iconBg: "#383E56",
+    date: "October 2026 - current",
+    points: [
+      "Worked with Python and machine learning libraries to perform data analysis, preprocessing, and model development.",
+     "Collected, cleaned, and transformed datasets, handling missing values and preparing data for machine learning algorithms",
+     "Performed Exploratory Data Analysis (EDA) to identify data patterns, trends, correlations, and meaningful insights",
+     " Implemented and experimented with supervised machine learning algorithms, including classification and regression models.",
+     "Evaluated model performance using appropriate evaluation metrics and explored techniques to improve prediction accuracy.",
+     "Applied feature selection, data preprocessing, and hyperparameter tuning techniques to optimize machine learning model performance.",
+    ],
+  },
+  {
+    title: "Software Developer",
+    companyName: "Turn 360 Brand Builders",
+    icon: creator,
+    iconBg: "#383E56",
+    date: "July 2026 - December 2026",
+    points: [
+      "  Developed responsive and interactive web applications using React.js, Next.js, Tailwind CSS, JavaScript, and reusable UI components",
+       " Built full-stack applications using the MERN stack, developing React.js frontends, Express.js REST APIs, and MongoDB database integrations.",
+       "Developed and maintained RESTful APIs using Node.js and Express.js, implementing CRUD operations, authentication, and seamless frontend-backend integration.",
+       " Designed and developed cross-platform mobile applications using React Native with API integration and responsive user interfaces.",
+       "Worked with MySQL for relational database design, queries, data management, and backend application integration; familiar with WordPress for website development and content management.",
+       "Participated in debugging, testing, performance optimization, and responsive design improvements to enhance user experience.",
+      "Collaborated with team members using Git and GitHub for version control, feature development, code reviews, and project management in an Agile environment."
+    ],
+  },
+  {
     title: "Jnr Mernstack Developer",
     companyName: "DRUV 360",
     icon: creator,
     iconBg: "#383E56",
-    date: "October 2025 - April 2026",
+    date: "October 2025 - June 2026",
     points: [
       " Developed and maintained scalable full-stack web applications using MongoDB, Express.js, React.js, and Node.js.",
     "Designed responsive and mobile-friendly user interfaces using React.js, Tailwind CSS, and reusable UI components.",
@@ -154,7 +186,7 @@ const experiences: TExperience[] = [
     ],
   },
   {
-    title: "FullStack web Developer",
+    title: "FullStack web Developer Intern",
     companyName: "Techmaghi",
     icon: creator,
     iconBg: "#E6DEDD",
@@ -213,7 +245,7 @@ const testimonials: TTestimonial[] = [
 
 const projects: TProject[] = [
   {
-    name: "D-Store",
+    name: "AachiammaFoods",
     description:
       "Web-based e-commerce platform that allows users to search, order and pay from the shop by online, providing a convenient and efficient solution for buying favourite products through your mobile.",
     tags: [
@@ -230,8 +262,143 @@ const projects: TProject[] = [
         color: "pink-text-gradient",
       },
     ],
+    image: aachimma,
+    sourceCodeLink: "https://github.com/DHANOOP-P/e--commerce-d-store",
+    sourceLink:"https://aachiammafoods.com/"
+  },
+  {
+    name: "silverSpoon",
+    description:
+      "Web-based e-commerce platform that allows users to search, order and pay from the shop by online, providing a convenient and efficient solution for buying favourite products through your mobile.",
+    tags: [
+      {
+        name: "ReactJS",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: Silverspoon,
+    sourceCodeLink: "https://github.com/DHANOOP-P/e--commerce-d-store",
+    sourceLink:"https://silverspoon.cafe/"
+  },
+  {
+    name: "Matchwell Furniture",
+    description:
+      "Web-based e-commerce platform that allows users to search, order and pay from the shop by online, providing a convenient and efficient solution for buying favourite products through your mobile.",
+    tags: [
+      {
+        name: "NextJS",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: matchwell,
+    sourceCodeLink: "https://github.com/DHANOOP-P/e--commerce-d-store",
+    sourceLink:"https://matchwellfurniture.in/"
+  },
+  {
+    name: "Signe silks",
+    description:
+      "Web-based ladies western attiere e-commerce platform that allows users to search, order and pay from the shop by online, providing a convenient and efficient solution for buying favourite products through your mobile.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: signe,
+    sourceCodeLink: "https://github.com/DHANOOP-P/e--commerce-d-store",
+    sourceLink:"https://signe-frontend-ochre.vercel.app/"
+  },
+
+  {
+    name: "Hoomenbeen",
+    description:
+      "Web-based e-commerce platform that allows users to search, order and pay from the shop by online, providing a convenient and efficient solution for buying favourite products through your mobile.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: Hoomenbeen,
+    sourceCodeLink: "https://github.com/DHANOOP-P/e--commerce-d-store",
+    sourceLink:"https://hoomenbeen.vercel.app/"
+  },
+  {
+    name: "Liora",
+    description:
+      "Web-based e-commerce platform that allows users to search, order and pay from the shop by online, providing a convenient and efficient solution for buying favourite products through your mobile.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: liora,
+    sourceCodeLink: "https://github.com/DHANOOP-P/e--commerce-d-store",
+    sourceLink:"https://hoomenbeen.vercel.app/"
+  },
+  
+  {
+    name: "D-store",
+    description:
+      "Web-based e-commerce dropshipping platform platform that allows users to search, order and pay from the shop by online, providing a convenient and efficient solution for buying favourite products through your mobile.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "pink-text-gradient",
+      },
+    ],
     image: dstore,
     sourceCodeLink: "https://github.com/DHANOOP-P/e--commerce-d-store",
+    sourceLink:"https://d-store.vercel.app/"
   },
   {
     name: "Gameplan",
@@ -273,7 +440,30 @@ const projects: TProject[] = [
       },
     ],
     image: tripguide,
-    sourceCodeLink: "https://github.com/DHANOOP-P/Pragati",
+    sourceCodeLink: "https://github.com/DHANOOP-P/Pragati.git",
+    sourceLink:"https://pragati-ten-azure.vercel.app/"
+  },
+  
+  {
+    name: "PragatiApp",
+    description:
+      "official Androidapplication handling event registration to pragati-the biggest fest hosted by Government Engineering College Wayanad ",
+    tags: [
+      {
+        name: "reactNative",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "green-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: tripguide,
+    sourceCodeLink: "https://github.com/DHANOOP-P/PragatiApp.git",
   },
 ];
 

@@ -16,7 +16,13 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
   tags,
   image,
   sourceCodeLink,
+  sourceLink,
 }) => {
+  const openSource = () => {
+    if (!sourceLink) return;
+    window.open(sourceLink, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <motion.div variants={fadeIn("up", "spring", index * 0.5, 0.75)}>
       <Tilt
@@ -26,7 +32,12 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
         tiltMaxAngleY={30}
         glareColor="#aaa6c3"
       >
-        <div className="bg-tertiary w-full rounded-2xl p-5 sm:w-[300px]">
+        <div
+          className={`bg-tertiary w-full rounded-2xl p-5 sm:w-[300px] ${
+            sourceLink ? "cursor-pointer" : ""
+          }`}
+          onClick={openSource}
+        >
           <div className="relative h-[230px] w-full">
             <img
               src={image}
@@ -35,7 +46,10 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
             />
             <div className="card-img_hover absolute inset-0 m-3 flex justify-end">
               <div
-                onClick={() => window.open(sourceCodeLink, "_blank")}
+                onClick={(event) => {
+                  event.stopPropagation();
+                  window.open(sourceCodeLink, "_blank", "noopener,noreferrer");
+                }}
                 className="black-gradient flex h-10 w-10 cursor-pointer items-center justify-center rounded-full"
               >
                 <img
