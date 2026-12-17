@@ -34,7 +34,7 @@ import {
   threejs,
   dstore,
 } from "../assets";
-import {aachimma,Silverspoon,matchwell,Hoomenbeen,signe,liora} from "../assets/projectimg";
+import {aachimma,Silverspoon,matchwell,Hoomenbeen,signe,liora,budgethomes} from "../assets/projectimg";
 
 export const navLinks: TNavLink[] = [
   {
@@ -307,8 +307,30 @@ const projects: TProject[] = [
       },
     ],
     image: matchwell,
-    sourceCodeLink: "https://github.com/DHANOOP-P/e--commerce-d-store",
+    sourceCodeLink: "https://github.com/getturn360/MatchwellNew.git",
     sourceLink:"https://matchwellfurniture.in/"
+  },
+  {
+    name: "Budget Homes",
+    description:
+      "Developed a full-stack real estate platform that enables clients to explore available properties and express their interest through contact inquiries. Implemented a secure admin panel with property management functionality",
+    tags: [
+      {
+        name: "NextJS",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: budgethomes,
+    sourceCodeLink: "https://github.com/DHANOOP-P/DreamHome.git",
+    sourceLink:"https://www.budgethomes.online/"
   },
   {
     name: "Signe silks",
