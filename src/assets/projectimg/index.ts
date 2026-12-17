@@ -4,5 +4,5 @@ import matchwell from "./matchwell.png";
 import Hoomenbeen from "./Hoomenbeen.png";
 import signe from "./signe.png";
 import liora from "./liora.png";
-
-export { aachimma, Silverspoon, matchwell, Hoomenbeen,signe,liora };
+import budgethomes from "./budgethomes.png";
+export { aachimma, Silverspoon, matchwell, Hoomenbeen,signe,liora,budgethomes };
